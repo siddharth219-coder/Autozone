@@ -1,0 +1,71 @@
+
+{
+  "cars": [
+    {
+      "id": 1,
+      "brand": "BMW",
+      "model": "M4 Competition",
+      "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=900",
+      "price": 14500000,
+      "builtYear": 2024,
+      "transmission": "Automatic",
+      "hp": 503,
+      "torque": 650
+    },
+    {
+      "id": 2,
+      "brand": "Mercedes-Benz",
+      "model": "C-Class C300",
+      "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=900",
+      "price": 6900000,
+      "builtYear": 2023,
+      "transmission": "Automatic",
+      "hp": 255,
+      "torque": 400
+    },
+    {
+      "id": 3,
+      "brand": "Audi",
+      "model": "RS5 Sportback",
+      "image": "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=900",
+      "price": 11200000,
+      "builtYear": 2024,
+      "transmission": "Automatic",
+      "hp": 444,
+      "torque": 600
+    },
+    {
+      "id": 4,
+      "brand": "Porsche",
+      "model": "911 Carrera",
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900",
+      "price": 19800000,
+      "builtYear": 2024,
+      "transmission": "Automatic",
+      "hp": 379,
+      "torque": 450
+    },
+    {
+      "id": 5,
+      "brand": "Lamborghini",
+      "model": "Huracan EVO",
+      "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=900",
+      "price": 35000000,
+      "builtYear": 2023,
+      "transmission": "Automatic",
+      "hp": 631,
+      "torque": 600
+    },
+    {
+      "id": 6,
+      "brand": "Ford",
+      "model": "Mustang GT",
+      "image": "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?w=900",
+      "price": 7500000,
+      "builtYear": 2023,
+      "transmission": "Manual",
+      "hp": 450,
+      "torque": 529
+    }
+  ]
+}
