@@ -56,8 +56,8 @@ function AddCar({ closeForm, onCarAdded, editCar, darkMode }) {
     return (
         <div className="fixed inset-0 bg-black/60 flex items-center justify-center z-50 p-4">
             <form onSubmit={handleSubmit} className={`p-6 rounded-xl w-full max-w-lg max-h-[90vh] overflow-y-auto transition-colors duration-300 ${darkMode
-                    ? "bg-[#1D1E1A] text-white"
-                    : "bg-[#FBF9F4] text-[#111210]"
+                ? "bg-[#1D1E1A] text-white"
+                : "bg-[#FBF9F4] text-[#111210]"
                 }`}>
                 <h2 className="text-2xl font-bold mb-5 text-[#C6A96B]">{editCar ? "Edit Car" : "Add New Car"}</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -69,9 +69,23 @@ function AddCar({ closeForm, onCarAdded, editCar, darkMode }) {
 
                     <input name="builtYear" type="number" placeholder="Built Year" value={car.builtYear} onChange={handleChange} className="border p-3 rounded" required />
 
-                    <select name="transmission" value={car.transmission} onChange={handleChange} className="border p-3 rounded" required>
+                    <select
+                        name="transmission"
+                        value={car.transmission}
+                        onChange={handleChange}
+                        className={`border p-3 rounded outline-none transition-colors duration-300 ${darkMode
+                                ? "bg-[#1D1E1A] text-white"
+                                : "bg-[#FBF9F4] text-[#111210]"
+                            }`}
+                        style={{
+                            colorScheme: darkMode ? "dark" : "light"
+                        }}
+                        required
+                    >
                         <option value="">Select Transmission</option>
+
                         <option value="Automatic">Automatic</option>
+
                         <option value="Manual">Manual</option>
                     </select>
 
@@ -83,8 +97,8 @@ function AddCar({ closeForm, onCarAdded, editCar, darkMode }) {
                 </div>
 
                 <div className="flex justify-end gap-3 mt-6">
-                    <button type="button" onClick={closeForm} className="px-4 py-2 rounded bg-gray-300">Cancel</button>
-                    <button type="submit" className="px-4 py-2 rounded bg-[#C6A96B] text-black font-semibold">{editCar ? "Update Car : " : "Add Car"}</button>
+                    <button type="button" onClick={closeForm} className="px-4 py-2 cursor-pointer rounded bg-red-500 hover:bg-red-800 transition 1s">Cancel</button>
+                    <button type="submit" className="px-4 py-2 rounded bg-[#C6A96B] cursor-pointer text-black font-semibold">{editCar ? "Update Car : " : "Add Car"}</button>
                 </div>
             </form>
         </div>

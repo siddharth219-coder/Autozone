@@ -58,9 +58,12 @@ const Home = () => {
                 </div>
 
                 <div className="flex items-center gap-2">
-                    <CiSearch color="#C6A96B" size={20} />
+                    <label htmlFor="search" className="cursor-pointer flex items-center justify-center">
+                        <CiSearch color="#C6A96B" size={20} />
+                    </label>
 
                     <input
+                        id='search'
                         type="text"
                         placeholder="Search cars..."
                         value={search}
